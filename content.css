@@ -1,0 +1,8 @@
+#jom-panel{position:fixed;top:80px;left:12px;z-index:2147483647;width:260px;background:#fff;color:#222;border:1px solid #c9c9c9;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.2);font:13px/1.5 Tahoma,Arial,sans-serif;direction:rtl}
+#jom-panel header{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;background:#e4002b;color:#fff;border-radius:8px 8px 0 0;cursor:pointer;font-weight:bold}
+#jom-panel .jom-body{padding:10px;display:flex;flex-direction:column;gap:8px}
+#jom-panel.jom-min .jom-body{display:none}
+#jom-panel input,#jom-panel select,#jom-panel button{font:inherit;padding:4px 6px;border:1px solid #bbb;border-radius:4px;width:100%;box-sizing:border-box}
+#jom-panel button{background:#f4f4f4;cursor:pointer}
+#jom-panel button:hover{background:#e8e8e8}
+.jom-sec{display:flex;flex-direction:column;gap:8px}
