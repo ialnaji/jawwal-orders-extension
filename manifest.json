@@ -27,8 +27,7 @@
     },
     {
       "matches": ["https://esales.jawwal.ps/jawwalPaltelSales*"],
-      "js": ["content.js"],
-      "css": ["content.css"],
+      "js": ["crypto.js", "content.js"],
       "run_at": "document_idle"
     }
   ]
